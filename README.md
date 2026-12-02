@@ -1,31 +1,10 @@
-<div align="center">
+# Hello there 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=4000&pause=1000&color=4B4B4B&center=true&vCenter=true&width=600&lines=Software+Engineer+%40+Technoforte;Open+Source+Contributor+%40+OpenG2P;Creator+of+AuthEngine+platform" alt="Typing SVG" />
+I'm Niranjan, a software engineer based in Bengaluru, India.<br>
+I contribute to [OpenG2P](https://github.com/OpenG2P) and build [AuthEngine](https://github.com/auth-engine).
 
-</div>
-<div align="center">
-<a href="mailto:qniranjan.dev@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/q-niranjan/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://q-niranjan.vercel.app/" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" />
-</a>
-<a href="https://docs.authengine.org" target="_blank">
-  <img src="https://img.shields.io/badge/AuthEngine-Docs-6366F1?style=for-the-badge&logoColor=white" />
-</a>
-<img src="https://komarev.com/ghpvc/?username=Q-Niranjan&abbreviated=true&style=for-the-badge"/>
+### Connect with me:
 
-</div>
+[My LinkedIn Profile!](https://www.linkedin.com/in/q-niranjan/)
 
-<br/>
-
-<div align="center">
-  Software engineer building production-grade software and scalable systems.<br/>
-  Open source contributor at <a href="https://github.com/OpenG2P">OpenG2P</a>, building dynamic registry systems.<br/>
-  Creator of <a href="https://github.com/auth-engine">AuthEngine</a>, a production-grade IAM platform with built-in OIDC.
-</div>
-
-<br/>
+You can email me at qniranjan(dot)dev(at)gmail(dot)com
