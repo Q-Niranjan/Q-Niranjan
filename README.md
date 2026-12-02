@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=4000&pause=1000&color=4B4B4B&center=true&vCenter=true&width=600&lines=Backend+Developer+%40+Technoforte;Open+Source+Contributor+%40+OpenG2P;Creator+of+AuthEngine+platform" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=4000&pause=1000&color=4B4B4B&center=true&vCenter=true&width=600&lines=Software+Engineer+%40+Technoforte;Open+Source+Contributor+%40+OpenG2P;Creator+of+AuthEngine+platform" alt="Typing SVG" />
 
 </div>
 <div align="center">
@@ -23,11 +23,9 @@
 <br/>
 
 <div align="center">
-  Software engineer with 2+ years building production systems at national scale.<br/>
-  Focused on identity &amp; access management, distributed systems, and developer infrastructure.<br/>
+  Software engineer building production-grade software and scalable systems.<br/>
   Open source contributor at <a href="https://github.com/OpenG2P">OpenG2P</a>, building dynamic registry systems.<br/>
-  Currently building <a href="https://github.com/auth-engine">AuthEngine</a> —
-  <a href="https://docs.authengine.org"> docs </a>  production-grade IAM platform with built-in OIDC.
+  Creator of <a href="https://github.com/auth-engine">AuthEngine</a>, a production-grade IAM platform with built-in OIDC.
 </div>
 
 <br/>
